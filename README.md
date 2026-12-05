@@ -20,7 +20,8 @@ A passionate **Software Developer & Technical Engineer** with a strong backgroun
 
 * **AWS Certified Solutions Architect – Associate**
 * **HashiCorp Certified Terraform Associate**
-* *Currently preparing for:* **Certified Kubernetes Administrator (CKA)**
+* **Claude Certified Developer - Foundations**
+
 
 ---
 ### 🌐 Connect with Me
